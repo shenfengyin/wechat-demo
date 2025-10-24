@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, "Microsoft YaHei", sans-serif; margin: 0; padding: 12px; background:#f7f7f7; }
+.container { max-width: 1000px; margin: auto; }
+h1 { text-align: center; margin-bottom: 8px; }
+.card { background: white; padding: 12px; margin: 10px 0; border-radius: 8px; box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
+.subcard { background:#fafafa; padding:10px; border-radius:6px; margin-bottom:10px; }
+.row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.row input { flex:1; min-width:140px; }
+input, select, button { padding:8px; border:1px solid #e6e6e6; border-radius:6px; font-size:14px; }
+button { background:#1370d9; color:#fff; cursor:pointer; }
+button.muted { background:#999; }
+.muted { color:#666; font-size:13px; }
+.form-grid { display:grid; grid-template-columns: 1fr; gap:8px; }
+@media (min-width:700px) {
+  .form-grid { grid-template-columns: repeat(2, 1fr); }
+  input { width:100%; }
+}
+.emp-table { width:100%; border-collapse: collapse; margin-top:12px; font-size:14px; }
+.emp-table th, .emp-table td { border:1px solid #eee; padding:8px; text-align:left; }
+.table-wrap { overflow-x:auto; }
+.inline { display:inline-block; margin-left:8px; }
+label { font-weight:500; }
